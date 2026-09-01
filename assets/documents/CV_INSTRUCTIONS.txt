@@ -1,0 +1,113 @@
+===============================================
+IMPORTANT : COMMENT AJOUTER VOTRE CV
+===============================================
+
+Pour que le CV soit téléchargeable depuis le portfolio, voici ce que vous devez faire :
+
+1. CRÉER VOTRE CV EN PDF
+   - Utilisez Word, Google Docs, Canva, ou n'importe quel outil
+   - Exportez/Convertissez votre CV en PDF
+   - Nommez le fichier "CV.pdf"
+
+2. PLACER LE FICHIER
+   - Mettez votre CV.pdf dans le dossier "assets/documents/"
+   - Le chemin complet doit être : PortFolio/assets/documents/CV.pdf
+
+3. C'EST TOUT !
+   - Le lien de téléchargement dans le portfolio fonctionnera automatiquement
+   - Quand quelqu'un clique sur "Télécharger le CV", le PDF sera téléchargé
+
+===============================================
+CONTENU RECOMMANDÉ POUR VOTRE CV
+===============================================
+
+📌 INFOS PERSONNELLES
+- Nom complet
+- Email professionnel
+- Téléphone
+- LinkedIn (URL)
+- GitHub (URL)
+- Localisation (Nouméa, Nouvelle-Calédonie)
+
+🎓 FORMATION
+- BTS SIO option SLAM (1ère année)
+- Lycée Dick Ukeiwé, Nouméa
+- Date d'entrée et année d'obtention (estimée)
+
+💼 EXPÉRIENCES PROFESSIONNELLES
+- Stage(s) effectué(s) ou en cours
+- Projets scolaires importants
+- Freelance ou bénévole
+
+🛠️ COMPÉTENCES TECHNIQUES
+- Langages de programmation (HTML, CSS, JavaScript, PHP, etc.)
+- Bases de données (MySQL, MariaDB)
+- Outils et logiciels (VS Code, Git, GitHub, Linux, etc.)
+- Méthodologies (Agile, Scrum, etc.)
+
+💬 LANGUES
+- Français
+- Anglais
+- Autres...
+
+📚 CERTIFICATIONS (optionnel)
+- Certifications obtenues ou en cours
+
+===============================================
+FORMAT ET PRÉSENTATION
+===============================================
+
+✅ À FAIRE :
+- Soyez concis et direct (1-2 pages maximum)
+- Utilisez une hiérarchie claire (titres, listes)
+- Accent sur vos réalisations plutôt que les tâches
+- Personnalisez pour chaque candidature
+
+❌ À ÉVITER :
+- Trop de couleurs ou de fantaisies
+- Texte trop petit ou illisible
+- Informations obsolètes
+- Trop d'informations (maximalisme)
+
+===============================================
+EXEMPLE DE STRUCTURE
+===============================================
+
+JEAN DUPONT
+Email | Téléphone | LinkedIn | GitHub
+Nouméa, Nouvelle-Calédonie
+
+--- FORMATION ---
+BTS Services Informatiques aux Organisations (SIO)
+Option Solutions Logicielles et Applications Métier (SLAM)
+Lycée Dick Ukeiwé, Nouméa | 2024-2026
+
+--- COMPÉTENCES TECHNIQUES ---
+Langages : HTML5, CSS3, JavaScript, PHP, SQL
+Bases de données : MySQL, MariaDB
+Outils : VS Code, Git/GitHub, GitHub, Linux (Ubuntu)
+Frameworks : Bootstrap (notions)
+Méthodologies : Agile
+
+--- EXPÉRIENCES ---
+Stage - [Entreprise] | [Période]
+- Description de tâches et réalisations
+- Technos utilisées
+
+Projet Personnel - Mon Portfolio
+- Site portfolio responsive en HTML/CSS/JavaScript
+- Démonstration des compétences front-end
+
+--- PROJETS SCOLAIRES ---
+Projet PHP-MySQL - [Nom]
+- [Description]
+
+--- LANGUES ---
+Français : Natif/Courant
+Anglais : Intermédiaire/Courant
+
+===============================================
+
+Remplacez ce fichier par votre vrai CV.pdf et le tour est joué ! 🎉
+
+Questions ? Consultez la documentation en ligne des outils que vous utilisez 📚
