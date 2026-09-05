@@ -54,7 +54,6 @@ body {
     overflow-x: hidden;
 }
 
-/* Barre de défilement personnalisée */
 ::-webkit-scrollbar {
     width: 10px;
 }
@@ -72,7 +71,6 @@ body {
     background: var(--color-primary-light);
 }
 
-/* ====== UTILITAIRES ====== */
 .container {
     max-width: 1200px;
     margin: 0 auto;
@@ -98,7 +96,7 @@ body {
     background-clip: text;
 }
 
-/* ====== BOUTONS ====== */
+
 .btn {
     display: inline-block;
     padding: var(--spacing-md) var(--spacing-lg);

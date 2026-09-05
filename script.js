@@ -37,7 +37,6 @@ const observer = new IntersectionObserver((entries) => {
     });
 }, observerOptions);
 
-// Observe tous les éléments avec la classe 'scroll-animation'
 document.querySelectorAll('.project-card, .skill-category, .contact-item').forEach(element => {
     element.classList.add('scroll-animation');
     observer.observe(element);
@@ -59,7 +58,7 @@ window.addEventListener('scroll', () => {
 });
 
 // ====== FORMULAIRE DE CONTACT ======
-// Gère la soumission du formulaire de contact
+//
 
 const contactForm = document.getElementById('contactForm');
 const formMessage = document.getElementById('formMessage');
@@ -94,8 +93,6 @@ contactForm.addEventListener('submit', async (e) => {
     
     // Réinitialise le formulaire
     contactForm.reset();
-    
-    // Garde le message visible pendant 5 secondes puis le cache
     setTimeout(() => {
         formMessage.style.display = 'none';
     }, 5000);
@@ -112,7 +109,7 @@ function showMessage(message, type) {
 }
 
 // ====== SMOOTH SCROLL PERSONNALISÉ ======
-// Pour une expérience de scroll plus fluide
+//
 
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
@@ -136,12 +133,11 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 });
 
 // ====== ACTIVE NAV LINK ======
-// Surligne le lien de navigation actuel selon la section visible
+//
 
 window.addEventListener('scroll', () => {
     let current = '';
     
-    // Récupère toutes les sections
     const sections = document.querySelectorAll('section');
     
     sections.forEach(section => {
@@ -153,8 +149,6 @@ window.addEventListener('scroll', () => {
             current = section.getAttribute('id');
         }
     });
-    
-    // Retire la classe active de tous les liens
     document.querySelectorAll('.nav-link').forEach(link => {
         link.style.color = 'var(--color-text-secondary)';
     });
@@ -166,13 +160,6 @@ window.addEventListener('scroll', () => {
         }
     });
 });
-
-// ====== INERTIE AU DÉFILEMENT ======
-// Ajoute des micros-animations pour une meilleure expérience utilisateur
-
-// Cette partie améliore l'expérience utilisateur avec des micros-animations
-
-// ====== UTILITAIRES ======
 
 /**
  * Détecte si un élément est visible dans la viewport
@@ -200,9 +187,6 @@ function formatDate(date) {
     };
     return new Date(date).toLocaleDateString('fr-FR', options);
 }
-
-// ====== ÉVÉNEMENT PAGE CHARGÉE ======
-// Déclenche des animations au chargement de la page
 
 document.addEventListener('DOMContentLoaded', () => {
     console.log('✓ Portfolio chargé avec succès');
